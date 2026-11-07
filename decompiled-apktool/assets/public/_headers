@@ -1,0 +1,43 @@
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/registerSW.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Built scripts and styles: always revalidate (a 304 when unchanged). Pages
+# answers a missing /assets file with index.html (200); with a cache lifetime
+# a browser kept that HTML as the "script" for hours after a deploy, so the
+# app hung on its loader in Safari (private mode, with an empty cache, worked).
+/assets/*
+  Cache-Control: no-cache
+
+# Native app live updates: the manifest must always be fresh.
+/app-update/latest.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Permissions-Policy: the website uses none of camera, microphone or location
+# (photos are picked with a file input; the camera and location are used only
+# by the native app, which loads its bundled copy from capacitor:// or
+# https://localhost and never gets these headers). Clipboard stays for the OTP
+# paste button. Fees go to the gateway by redirect, not the Payment Request API.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https: http:; media-src 'self' data: blob: https: http:; connect-src 'self' data: blob: https: http:; frame-src 'self' blob: data: https:; worker-src 'self' blob:; manifest-src 'self'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), bluetooth=(), midi=(), display-capture=(), magnetometer=(), gyroscope=(), accelerometer=(), clipboard-read=(self), clipboard-write=(self)
+
+# The store link (students.etlab.app/app): never cached, so a change to the
+# redirect reaches every phone at once (QR scans reopened an old copy).
+/app/*
+  Cache-Control: no-cache, no-store, must-revalidate

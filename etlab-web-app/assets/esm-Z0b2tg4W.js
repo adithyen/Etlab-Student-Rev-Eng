@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-CMde5z2x.js","assets/dist-BW7Wjkre.js","assets/rolldown-runtime-Dd_uD5pT.js"])))=>i.map(i=>d[i]);
+import{n as e}from"./rolldown-runtime-Dd_uD5pT.js";import{s as t}from"./dist-BW7Wjkre.js";import{t as n}from"./preload-helper-Czpn1I53.js";var r=e({Browser:()=>i}),i=t(`Browser`,{web:()=>n(()=>import(`./web-CMde5z2x.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1,2]))});export{r as n,i as t};

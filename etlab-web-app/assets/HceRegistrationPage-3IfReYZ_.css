@@ -1,0 +1,1 @@
+:where(html.s-hce-registration-page) .hce-form{margin-bottom:4px}:where(html.s-hce-registration-page) .hce-subject{cursor:pointer}:where(html.s-hce-registration-page) .hce-subject.is-picked{border-color:var(--primary-text);background:var(--tint-teal)}:where(html.s-hce-registration-page) .hce-subject input{width:18px;height:18px;accent-color:var(--primary-text)}

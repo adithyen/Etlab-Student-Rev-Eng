@@ -1,0 +1,1 @@
+var e=(e,t)=>{if(typeof window>`u`)return t;let n=new URLSearchParams(window.location.search);for(let t of[`view`,`tab`]){let r=n.get(t)?.trim().toLowerCase(),i=r?e.find(e=>e.toLowerCase()===r):void 0;if(i)return i}return t};export{e as t};

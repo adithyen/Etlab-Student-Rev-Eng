@@ -1,0 +1,124 @@
+[
+  {
+    "id": "gcek",
+    "name": "Government College of Engineering Kannur",
+    "shortName": "GCEK",
+    "apiBaseUrl": "",
+    "domains": [
+      "gcek.ac.in"
+    ],
+    "keywords": [
+      "government college of engineering kannur",
+      "gce kannur",
+      "gcek",
+      "kannur engineering"
+    ]
+  },
+  {
+    "id": "vjec",
+    "name": "Vimal Jyothi College of Engineering",
+    "shortName": "VJEC",
+    "apiBaseUrl": "",
+    "domains": [
+      "vjcet.org"
+    ],
+    "keywords": [
+      "vimal jyothi institute of technology",
+      "vimal jyothi",
+      "vjec"
+    ]
+  },
+  {
+    "id": "jec",
+    "name": "Jyothi Engineering College Thrissure",
+    "shortName": "JEC",
+    "apiBaseUrl": "",
+    "domains": [
+      "jecc.ac.in"
+    ],
+    "keywords": [
+      "jyothi engineering college thrissure",
+      "jyothi engineering college thrissur",
+      "jec",
+      "jecc",
+      "thrissur engineering"
+    ]
+  },
+  {
+    "id": "gecw",
+    "name": "Government Engineering College Wayanad",
+    "shortName": "GECW",
+    "apiBaseUrl": "",
+    "domains": [
+      "gecwyd.ac.in"
+    ],
+    "keywords": [
+      "government engineering college wayanad",
+      "gec wayanad",
+      "gecw",
+      "wayanad engineering"
+    ]
+  },
+  {
+    "id": "mace",
+    "name": "Mar Athanasius College of Engineering",
+    "shortName": "MACE",
+    "apiBaseUrl": "",
+    "domains": [
+      "mace.ac.in"
+    ],
+    "keywords": [
+      "mar athanasius college of engineering",
+      "mace",
+      "kothamangalam engineering"
+    ]
+  },
+  {
+    "id": "tkmce",
+    "name": "TKM College of Engineering",
+    "shortName": "TKMCE",
+    "apiBaseUrl": "",
+    "domains": [
+      "tkmce.ac.in"
+    ],
+    "keywords": [
+      "tkm college of engineering",
+      "tkmce",
+      "kollam engineering"
+    ]
+  },
+  {
+    "id": "sbce",
+    "name": "Sree Buddha College of Engineering",
+    "shortName": "SBCE",
+    "apiBaseUrl": "",
+    "domains": [
+      "sbce.ac.in"
+    ],
+    "keywords": [
+      "sree buddha college of engineering",
+      "sbce",
+      "ernakulam engineering"
+    ]
+  },
+  {
+    "id": "baselius",
+    "name": "Baselius College Kottayam",
+    "shortName": "Baselius",
+    "apiBaseUrl": "",
+    "domains": [
+      "baselius.etlab.in"
+    ],
+    "keywords": []
+  },
+  {
+    "id": "etlab",
+    "name": "Etlab",
+    "shortName": "Etlab",
+    "apiBaseUrl": "",
+    "domains": [
+      "demo.etlab.in"
+    ],
+    "keywords": []
+  }
+]

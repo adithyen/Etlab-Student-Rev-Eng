@@ -1,0 +1,1 @@
+var e=e=>{if(e==null)return``;let t=String(e).trim();return t?/^-?\d+(\.\d+)?$/.test(t)?t.replace(/(\.\d*?[1-9])0+$/,`$1`).replace(/\.0*$/,``):t:``};export{e as t};

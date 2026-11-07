@@ -1,0 +1,1 @@
+var e=e=>{let t=e.toLowerCase();return/(reject|cancel)/.test(t)?`bad`:/(approved|accepted|paid|booked|exited|returned)/.test(t)&&!/not all/.test(t)?`done`:/(pending|requested|applied|registered|review)/.test(t)?`warn`:`muted`};export{e as t};

@@ -1,0 +1,50 @@
+{
+	"appId": "com.adithyan.etlab",
+	"appName": "ETLab Mod",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	},
+	"ios": {
+		"contentInset": "automatic"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1200,
+			"launchAutoHide": false,
+			"backgroundColor": "#0f766e",
+			"showSpinner": false
+		},
+		"FirebaseMessaging": {
+			"presentationOptions": [
+				"badge",
+				"sound",
+				"alert"
+			]
+		},
+		"Keyboard": {
+			"resizeOnFullScreen": false
+		},
+		"SystemBars": {
+			"insetsHandling": "disable"
+		},
+		"BiometricAuth": {
+			"iosBiometricsLocalizedReason": "Authenticate to access your account",
+			"androidBiometricPromptTitle": "Biometric Authentication",
+			"androidBiometricPromptSubtitle": "Authenticate to access your account",
+			"androidBiometricPromptDescription": "Use your biometric credential to authenticate",
+			"androidBiometricPromptNegativeButtonText": "Cancel"
+		}
+	},
+	"experimental": {
+		"ios": {
+			"spm": {
+				"packageOptions": {
+					"@capacitor-firebase/messaging": {
+						"symlink": true
+					}
+				}
+			}
+		}
+	}
+}

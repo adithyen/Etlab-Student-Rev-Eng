@@ -1,0 +1,1 @@
+import{s as e}from"./dist-BW7Wjkre.js";var t=e(`FileOpener`);export{t as FileOpener};

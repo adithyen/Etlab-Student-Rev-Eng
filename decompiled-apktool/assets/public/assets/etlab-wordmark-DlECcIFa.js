@@ -1,0 +1,1 @@
+var e=`/assets/etlab-badge-BSACEjV0.png`,t=`/assets/etlab-wordmark-Y1aja6jO.png`;export{e as n,t};

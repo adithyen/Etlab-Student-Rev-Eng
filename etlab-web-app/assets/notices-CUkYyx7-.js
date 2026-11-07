@@ -1,0 +1,1 @@
+var e=e=>`${e.source||`notice`}:${e.id}`,t=e=>e===`batch`?`Class notice`:e===`news`?`News`:``;export{t as n,e as t};

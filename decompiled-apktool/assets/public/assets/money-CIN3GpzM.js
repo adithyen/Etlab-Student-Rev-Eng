@@ -1,0 +1,1 @@
+var e=e=>{let t=Number(e??0);return`₹${(Number.isFinite(t)?t:0).toLocaleString(`en-IN`,{minimumFractionDigits:2,maximumFractionDigits:2})}`};export{e as t};

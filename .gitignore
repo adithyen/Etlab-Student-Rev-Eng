@@ -1,0 +1,22 @@
+# User-specified exclusions
+Ideas/
+outputs/
+preview/
+Screenshots old/
+
+# Apktool intermediate build outputs
+decompiled-apktool/build/
+
+# Android binary outputs (published via GitHub Releases)
+*.apk
+*.idsig
+apk/
+apk/**
+
+# OS & Environment
+*.log
+*.tmp
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

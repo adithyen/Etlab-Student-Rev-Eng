@@ -1,0 +1,1 @@
+var e=(e,t)=>e.route_path?e.route_path:e.route_token?`/s/${e.route_token}`:``;export{e as t};

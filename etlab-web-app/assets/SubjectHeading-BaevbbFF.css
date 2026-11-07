@@ -1,0 +1,1 @@
+.subject-heading{flex-direction:column;gap:2px;min-width:0;display:flex}.subject-heading-meta{flex-wrap:wrap;align-items:baseline;gap:8px;font-size:12px;display:flex}.subject-heading-code{color:var(--text);letter-spacing:.02em;font-weight:600}.subject-heading-type{font-weight:600}.subject-heading-name{color:var(--text);overflow-wrap:anywhere}
