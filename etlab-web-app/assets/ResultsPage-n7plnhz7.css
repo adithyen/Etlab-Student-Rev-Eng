@@ -1,1 +1,91 @@
 :where(html.s-ktu-university-results) .ktu-results__regno{color:var(--text-muted);margin:0;font-size:12px;font-weight:600}:where(html.s-ktu-university-results) .ktu-results__aside{flex-direction:column;align-items:center;gap:6px;display:flex}:where(html.s-ktu-university-results) .ktu-results__status{border-radius:999px;padding:2px 8px;font-size:12px;font-weight:600}:where(html.s-ktu-university-results) .ktu-results__status--pass{background:var(--tint-green);color:var(--green-text)}:where(html.s-ktu-university-results) .ktu-results__status--fail{background:var(--tint-red);color:var(--red-text)}:where(html.s-ktu-university-results) .ktu-results__line{color:var(--text-muted);margin:6px 0 0;font-size:12px}:where(html.s-ktu-university-results) .ktu-results__group{margin-top:8px}:where(html.s-ktu-university-results) .ktu-results__group-head{justify-content:space-between;align-items:center;gap:8px;display:flex}:where(html.s-ktu-university-results) .ktu-results__group-title{color:var(--text);margin:0;font-size:16px;font-weight:600}:where(html.s-results-page) .results-exam-messages{gap:6px;margin:8px 0;display:grid}:where(html.s-results-page) .results-exam-message{color:var(--amber-text);background:#f59e0b1f;border-radius:8px;margin:0;padding:8px 10px;font-size:.85rem;font-weight:600}:where(html.s-results-page) .results-shell{min-height:100%;padding:14px 14px calc(92px + env(safe-area-inset-bottom,0px));flex-direction:column;gap:12px;display:flex}:where(html.s-results-page) .results-filter-card,:where(html.s-results-page) .results-message,:where(html.s-results-page) .semester-panel,:where(html.s-results-page) .detail-panel{background:var(--surface);border:1px solid #0f172a14;box-shadow:0 18px 40px #0f172a14}:where(html.s-results-page) .semester-panel,:where(html.s-results-page) .detail-panel{border-radius:16px;padding:16px}:where(html.s-results-page) .results-filter-card,:where(html.s-results-page) .results-message{border-radius:16px;padding:12px}:where(html.s-results-page) .semester-panel h3,:where(html.s-results-page) .detail-panel h3{color:var(--text);margin:0;font-size:20px;line-height:1.2}:where(html.s-results-page) .semester-panel p,:where(html.s-results-page) .detail-panel p{color:var(--text-muted);margin:0;font-size:14px;line-height:1.55}:where(html.s-results-page) .results-filter-grid{gap:10px;display:grid}:where(html.s-results-page) .internal-grid{grid-template-columns:minmax(0,220px)}:where(html.s-results-page) .university-grid{grid-template-columns:repeat(2,minmax(0,1fr))}:where(html.s-results-page) .results-field{flex-direction:column;gap:6px;display:flex}:where(html.s-results-page) .results-field span{color:var(--text-muted);font-size:12px;font-weight:600}:where(html.s-results-page) .results-field select,:where(html.s-results-page) .results-field input{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;padding:11px 13px;font-size:14px;font-weight:600}:where(html.s-results-page) .results-field select:disabled{opacity:.55}:where(html.s-results-page) .results-message.error{color:var(--red-text);background:var(--tint-red)}:where(html.s-results-page) .results-message.loading{justify-content:center;display:flex}:where(html.s-results-page) .results-stack{flex-direction:column;gap:10px;display:flex}:where(html.s-results-page) .semester-panel-head{justify-content:space-between;align-items:flex-start;gap:12px;display:flex}:where(html.s-results-page) .subject-title{color:var(--text);text-align:left;margin:0;font-size:16px;font-weight:600;line-height:1.35}:where(html.s-results-page) .subject-title.internal-title,:where(html.s-results-page) .subject-title.detail-title{font-size:16px}:where(html.s-results-page) .results-score-aside{flex-direction:column;align-items:flex-end;gap:4px;display:flex}:where(html.s-results-page) .inline-primary{color:var(--text);font-size:14px;font-weight:600}:where(html.s-results-page) .inline-secondary{color:var(--primary-text);font-size:12px;font-weight:600}:where(html.s-results-page) .results-internal-card{padding:14px 14px 12px}:where(html.s-results-page) .results-university-card{padding:10px 12px}:where(html.s-results-page) .results-metrics{border:1px solid var(--border);background:var(--surface);border-radius:16px;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px;padding:10px;display:grid}:where(html.s-results-page) .results-metrics .app-metric-pill{flex:initial;border-radius:16px;width:100%;min-width:0;padding:9px 10px}:where(html.s-results-page) .results-metrics .app-metric-pill__value{font-size:16px;line-height:1.15}:where(html.s-results-page) .internal-track{background:#94a3b82e;border-radius:999px;height:6px;overflow:hidden}:where(html.s-results-page) .internal-track-fill{background:#0f766e;border-radius:999px;height:100%}:where(html.s-results-page) .results-action,:where(html.s-results-page) .results-link-button{color:var(--blue-text);background:0 0;border:0;padding:0;font-size:14px;font-weight:600}:where(html.s-results-page) .subject-list{flex-direction:column;gap:10px;margin-top:14px;display:flex}@media (width>=980px){:where(html.s-results-page) .subject-list.compact-list,:where(html.s-results-page) .subject-list.detail-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;display:grid}}@media (width>=1400px){:where(html.s-results-page) .subject-list.compact-list,:where(html.s-results-page) .subject-list.detail-list{grid-template-columns:repeat(3,minmax(0,1fr))}}:where(html.s-results-page) .minor-section{border-top:1px solid var(--border);margin-top:18px;padding-top:16px}:where(html.s-results-page) .minor-section__header{justify-content:space-between;align-items:center;gap:10px;display:flex}:where(html.s-results-page) .minor-section__header h4{color:var(--text);margin:0;font-size:14px;font-weight:600}:where(html.s-results-page) .minor-section__header span{color:var(--text-muted);font-size:12px;font-weight:600}:where(html.s-results-page) .detail-toolbar{flex-wrap:wrap;gap:12px;margin-bottom:14px;display:flex}:where(html.s-results-page) .attempt-history{flex-wrap:wrap;gap:8px;display:flex}:where(html.s-results-page) .attempt-chip{color:var(--text-muted);background:var(--surface-2);border:1px solid var(--border);border-radius:999px;align-items:center;padding:7px 10px;font-size:12px;font-weight:600;display:inline-flex}:where(html.s-results-page) .attempt-chip.active{color:var(--blue-text);background:#dbeafeeb;border-color:#3b82f63d}@media (width<=720px){:where(html.s-results-page) .university-grid,:where(html.s-results-page) .internal-grid{grid-template-columns:1fr}:where(html.s-results-page) .results-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}:where(html.s-results-page) .semester-panel-head{flex-direction:column;align-items:stretch}}@media (width<=480px){:where(html.s-results-page) .results-shell{padding-left:12px;padding-right:12px}:where(html.s-results-page) .results-metrics{padding:9px}:where(html.s-results-page) .subject-title,:where(html.s-results-page) .subject-title.detail-title,:where(html.s-results-page) .subject-title.internal-title{font-size:16px}:where(html.s-results-page) .semester-panel h3,:where(html.s-results-page) .detail-panel h3{font-size:20px}}
+
+
+/* =========================================================
+   RESULTS & ANALYSIS DARK MODE & METRIC PILLS REFINEMENTS
+   ========================================================= */
+
+/* Results Page Metric Pill Cards (SGPA, CGPA, Earned, Total) */
+:root[data-theme='dark'] .app-metric-pill,
+:root:not([data-theme='light']) .app-metric-pill,
+:where(html.s-results-page) .results-metrics .app-metric-pill,
+:where(html.s-results-page) .app-metric-pill {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%) !important;
+  backdrop-filter: blur(28px) saturate(200%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(200%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+  border-radius: 16px !important;
+}
+
+:root[data-theme='dark'] .app-metric-pill__value,
+:root:not([data-theme='light']) .app-metric-pill__value,
+:where(html.s-results-page) .app-metric-pill__value {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+:root[data-theme='dark'] .app-metric-pill__label,
+:root:not([data-theme='light']) .app-metric-pill__label,
+:where(html.s-results-page) .app-metric-pill__label {
+  color: rgba(255, 255, 255, 0.65) !important;
+  font-weight: 600 !important;
+}
+
+:root[data-theme='dark'] .results-metrics,
+:root:not([data-theme='light']) .results-metrics,
+:where(html.s-results-page) .results-metrics {
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* PageShell, PageHeader & Academic Analysis Dark Theming */
+:root[data-theme='dark'] .page-header,
+:root:not([data-theme='light']) .page-header,
+:where(html.s-page-shell) .page-header,
+:where(html.s-analysis-page) .page-header {
+  background: #000000 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme='dark'] .page-title,
+:root:not([data-theme='light']) .page-title,
+:where(html.s-page-shell) .page-title,
+:where(html.s-analysis-page) .page-title {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+:root[data-theme='dark'] .page-shell-wrap,
+:root[data-theme='dark'] .page-shell,
+:root[data-theme='dark'] .page-content,
+:root[data-theme='dark'] .page-content__inner,
+:root:not([data-theme='light']) .page-shell-wrap,
+:root:not([data-theme='light']) .page-shell,
+:root:not([data-theme='light']) .page-content,
+:root:not([data-theme='light']) .page-content__inner,
+:where(html.s-analysis-page) .page-shell,
+:where(html.s-analysis-page) .page-shell-wrap,
+:where(html.s-analysis-page) .page-content,
+:where(html.s-analysis-page) .page-content__inner {
+  background: #000000 !important;
+}
+
+:root[data-theme='dark'] .semester-card-ochre,
+:root:not([data-theme='light']) .semester-card-ochre,
+:where(html.s-analysis-page) .semester-card-ochre,
+:where(html.s-analysis-page) .analysis-weak-points {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme='dark'] .detail-head,
+:root[data-theme='dark'] .detail-header,
+:where(html.s-analysis-page) .detail-head,
+:where(html.s-analysis-page) .detail-header {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}

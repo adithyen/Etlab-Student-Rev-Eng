@@ -22,3 +22,13 @@ __pycache__/
 Thumbs.db
 *.png
 
+# Local secrets, cookies & scratch dumps
+ota_latest.zip
+*.db
+scripts/working_auth_token.txt
+scripts/working_teachers.json
+scripts/dept2_staff.json
+scripts/temp_*.js
+scripts/formatted_test.js
+scripts/*.bak
+

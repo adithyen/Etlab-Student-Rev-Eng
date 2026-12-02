@@ -264,6 +264,8 @@
     .line 38
     invoke-direct {p0}, Lcom/etlab/studentapp/MainActivity;->keepContentInsideSystemBars()V
 
+    invoke-static {p0}, Lcom/etlab/mod/UpdateScheduler;->schedule(Landroid/app/Activity;)V
+
     return-void
 .end method
 

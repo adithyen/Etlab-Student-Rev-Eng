@@ -183,5 +183,6 @@
         </service>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.etlab.mod.UpdateCheckJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
     </application>
 </manifest>
