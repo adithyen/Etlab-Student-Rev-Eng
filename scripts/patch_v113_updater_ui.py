@@ -73,7 +73,7 @@ def patch_profile(path):
 
     modal_anchor = '(0,k.jsx)(CollegeDirectoryModal,{isOpen:isCollegeDirOpen,onClose:()=>setIsCollegeDirOpen(!1)})'
     modal_new = modal_anchor + ',(0,k.jsx)(AppUpdateModal,{isOpen:isUpdaterOpen,onClose:()=>setIsUpdaterOpen(!1),initialInfo:updStatus})'
-    if 'AppUpdateModal,' not in txt:
+    if '(0,k.jsx)(AppUpdateModal' not in txt:
         assert modal_anchor in txt, f"modal_anchor not found in {path}"
         txt = txt.replace(modal_anchor, modal_new, 1)
 
