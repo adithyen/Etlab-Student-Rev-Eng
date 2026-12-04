@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 32
+    .line 35
     iput-object p1, p0, Lcom/etlab/mod/UpdateCheckJobService$1;->this$0:Lcom/etlab/mod/UpdateCheckJobService;
 
     iput-object p2, p0, Lcom/etlab/mod/UpdateCheckJobService$1;->val$params:Landroid/app/job/JobParameters;
@@ -58,7 +58,7 @@
 .method public run()V
     .locals 3
 
-    .line 36
+    .line 39
     const/4 v0, 0x0
 
     :try_start_0
@@ -68,7 +68,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 39
+    .line 42
     iget-object v1, p0, Lcom/etlab/mod/UpdateCheckJobService$1;->this$0:Lcom/etlab/mod/UpdateCheckJobService;
 
     invoke-static {v1}, Lcom/etlab/mod/UpdateCheckJobService;->access$100(Lcom/etlab/mod/UpdateCheckJobService;)Z
@@ -77,14 +77,14 @@
 
     if-nez v1, :cond_0
 
-    .line 40
+    .line 43
     goto :goto_0
 
-    .line 37
+    .line 40
     :catchall_0
     move-exception v1
 
-    .line 39
+    .line 42
     iget-object v1, p0, Lcom/etlab/mod/UpdateCheckJobService$1;->this$0:Lcom/etlab/mod/UpdateCheckJobService;
 
     invoke-static {v1}, Lcom/etlab/mod/UpdateCheckJobService;->access$100(Lcom/etlab/mod/UpdateCheckJobService;)Z
@@ -93,7 +93,7 @@
 
     if-nez v1, :cond_0
 
-    .line 40
+    .line 43
     :goto_0
     iget-object v1, p0, Lcom/etlab/mod/UpdateCheckJobService$1;->this$0:Lcom/etlab/mod/UpdateCheckJobService;
 
@@ -101,7 +101,7 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/etlab/mod/UpdateCheckJobService;->jobFinished(Landroid/app/job/JobParameters;Z)V
 
-    .line 43
+    .line 46
     :cond_0
     return-void
 .end method

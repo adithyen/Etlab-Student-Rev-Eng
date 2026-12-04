@@ -12,7 +12,8 @@ import android.os.Build;
 public class UpdateScheduler {
     public static final int JOB_ID = 40404;
     public static final String PREFS = "etlab_mod_updater";
-    public static final String BASELINE_BUILD = "1.0.0-dfe20ae-mx4jdtjc";
+    public static final String MOD_VERSION = "1.1.3";
+    public static final String BASELINE_BUILD = "1.0.0-e3eb47e-mx8czon8";
     public static final String BASELINE_STORE = "1.5.7";
     private static final long FOUR_HOURS_MS = 4L * 60L * 60L * 1000L;
 
@@ -21,12 +22,11 @@ public class UpdateScheduler {
         try {
             Context ctx = activity.getApplicationContext();
             SharedPreferences sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
-            if (!sp.contains("baseline_build")) {
-                sp.edit()
-                    .putString("baseline_build", BASELINE_BUILD)
-                    .putString("baseline_store", BASELINE_STORE)
-                    .apply();
-            }
+            sp.edit()
+                .putString("baseline_build", BASELINE_BUILD)
+                .putString("baseline_store", BASELINE_STORE)
+                .putString("mod_version", MOD_VERSION)
+                .apply();
 
             if (Build.VERSION.SDK_INT >= 33) {
                 if (ctx.checkSelfPermission("android.permission.POST_NOTIFICATIONS") != PackageManager.PERMISSION_GRANTED) {

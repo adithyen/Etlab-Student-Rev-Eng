@@ -102,6 +102,8 @@
 
     move-result-object v0
 
+    invoke-static {p0, v0}, Lcom/etlab/mod/ModUpdaterBridge;->attach(Landroid/app/Activity;Landroid/webkit/WebView;)V
+
     invoke-virtual {v0}, Landroid/webkit/WebView;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
@@ -304,6 +306,8 @@
     move-result-object v0
 
     if-eqz v0, :cond_1
+
+    invoke-static {p0, v0}, Lcom/etlab/mod/ModUpdaterBridge;->attach(Landroid/app/Activity;Landroid/webkit/WebView;)V
 
     .line 108
     invoke-virtual {v0}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;

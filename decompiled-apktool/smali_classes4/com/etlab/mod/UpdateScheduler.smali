@@ -4,13 +4,15 @@
 
 
 # static fields
-.field public static final BASELINE_BUILD:Ljava/lang/String; = "1.0.0-dfe20ae-mx4jdtjc"
+.field public static final BASELINE_BUILD:Ljava/lang/String; = "1.0.0-e3eb47e-mx8czon8"
 
 .field public static final BASELINE_STORE:Ljava/lang/String; = "1.5.7"
 
 .field private static final FOUR_HOURS_MS:J = 0xdbba00L
 
 .field public static final JOB_ID:I = 0x9dd4
+
+.field public static final MOD_VERSION:Ljava/lang/String; = "1.1.3"
 
 .field public static final PREFS:Ljava/lang/String; = "etlab_mod_updater"
 
@@ -28,94 +30,95 @@
 .method public static schedule(Landroid/app/Activity;)V
     .locals 8
 
-    .line 20
+    .line 21
     const-string v0, "asked_notif_perm"
 
     const-string v1, "android.permission.POST_NOTIFICATIONS"
-
-    const-string v2, "baseline_build"
 
     if-nez p0, :cond_0
 
     return-void
 
-    .line 22
+    .line 23
     :cond_0
     :try_start_0
     invoke-virtual {p0}, Landroid/app/Activity;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v3
-
-    .line 23
-    const-string v4, "etlab_mod_updater"
-
-    const/4 v5, 0x0
-
-    invoke-virtual {v3, v4, v5}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v4
+    move-result-object v2
 
     .line 24
-    invoke-interface {v4, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+    const-string v3, "etlab_mod_updater"
 
-    move-result v6
+    const/4 v4, 0x0
 
-    if-nez v6, :cond_1
+    invoke-virtual {v2, v3, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v3
 
     .line 25
-    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
-    move-result-object v6
+    move-result-object v5
 
-    const-string v7, "1.0.0-dfe20ae-mx4jdtjc"
+    const-string v6, "baseline_build"
+
+    const-string v7, "1.0.0-e3eb47e-mx8czon8"
 
     .line 26
-    invoke-interface {v6, v2, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    move-result-object v2
+    move-result-object v5
 
     const-string v6, "baseline_store"
 
     const-string v7, "1.5.7"
 
     .line 27
-    invoke-interface {v2, v6, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    move-result-object v2
+    move-result-object v5
+
+    const-string v6, "mod_version"
+
+    const-string v7, "1.1.3"
 
     .line 28
-    invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+    invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v5
+
+    .line 29
+    invoke-interface {v5}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     .line 31
-    :cond_1
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v6, 0x21
 
     const/4 v7, 0x1
 
-    if-lt v2, v6, :cond_2
+    if-lt v5, v6, :cond_1
 
     .line 32
-    invoke-virtual {v3, v1}, Landroid/content/Context;->checkSelfPermission(Ljava/lang/String;)I
+    invoke-virtual {v2, v1}, Landroid/content/Context;->checkSelfPermission(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v5
 
-    if-eqz v2, :cond_2
+    if-eqz v5, :cond_1
 
     .line 33
-    invoke-interface {v4, v0, v5}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-interface {v3, v0, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
-    move-result v2
+    move-result v4
 
-    if-nez v2, :cond_2
+    if-nez v4, :cond_1
 
     .line 34
-    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-interface {v2, v0, v7}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    invoke-interface {v3, v0, v7}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v0
 
@@ -131,17 +134,17 @@
     invoke-virtual {p0, v0, v1}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
 
     .line 40
-    :cond_2
+    :cond_1
     const-string p0, "jobscheduler"
 
-    invoke-virtual {v3, p0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v2, p0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Landroid/app/job/JobScheduler;
 
     .line 41
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
     const v0, 0x9dd4
 
@@ -149,14 +152,14 @@
 
     move-result-object v1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_2
 
     .line 42
     new-instance v1, Landroid/content/ComponentName;
 
-    const-class v2, Lcom/etlab/mod/UpdateCheckJobService;
+    const-class v3, Lcom/etlab/mod/UpdateCheckJobService;
 
-    invoke-direct {v1, v3, v2}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    invoke-direct {v1, v2, v3}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     .line 43
     new-instance v2, Landroid/app/job/JobInfo$Builder;
@@ -191,7 +194,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 51
-    :cond_3
+    :cond_2
     goto :goto_0
 
     .line 50
