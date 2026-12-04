@@ -1,0 +1,10 @@
+{
+  "version": "1.1.3",
+  "buildId": "1.1.3-mod",
+  "minNativeVersion": "1.1.3",
+  "url": "https://github.com/adithyen/Etlab-Student-Rev-Eng/releases/download/v1.1.3/etlab-mod-ota-v1.1.3.zip",
+  "checksum": "0288763ca2295f3da261f6f7c12fb9b49145143035a59e613dd6a50e898b2080",
+  "sizeMb": 3.62,
+  "createdAt": "2026-12-04T09:04:55.800634+00:00",
+  "notes": "In-App GitHub Updater, Repo-Backed OTA Manifest & Results Grade/Mark Pills"
+}

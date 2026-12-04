@@ -61,6 +61,15 @@ function formatBytesMB(bytes) {
   return (bytes / (1024 * 1024)).toFixed(1) + " MB";
 }
 
+function cleanReleaseNotes(raw) {
+  return String(raw || "")
+    .replace(/^#{1,6}\s*/gm, "")
+    .replace(/\*\*(.*?)\*\*/g, "$1")
+    .replace(/`([^`]*)`/g, "$1")
+    .replace(/\\([`*_{}[\]()#+\-.!])/g, "$1")
+    .trim();
+}
+
 function parseReleaseJson(data, currentVer) {
   var rawTag = String(data.tag_name || "").trim();
   var latestVer = rawTag.replace(/^[vV]/, "").trim() || currentVer;
@@ -393,12 +402,12 @@ export function AppUpdateModal(props) {
                       ? "rgba(148, 163, 184, 0.2)"
                       : isUpdate
                         ? "rgba(20, 184, 166, 0.2)"
-                        : "rgba(34, 197, 94, 0.16)",
+                        : (info && info.status === "error" ? "rgba(239, 68, 68, 0.16)" : "rgba(34, 197, 94, 0.16)"),
                     color: checking
                       ? textMuted
                       : isUpdate
                         ? "#2dd4bf"
-                        : "#4ade80"
+                        : (info && info.status === "error" ? "#fca5a5" : "#4ade80")
                   },
                   children: checking
                     ? "Checking..."
@@ -442,7 +451,7 @@ export function AppUpdateModal(props) {
                 lineHeight: 1.45,
                 color: textMain
               },
-              children: info.releaseNotes
+              children: cleanReleaseNotes(info.releaseNotes)
             })
           ]
         }) : null,
